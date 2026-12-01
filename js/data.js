@@ -11,7 +11,7 @@ export const PROFILE = {
   cv: { en: 'assets/cv/Ismet_Guler_CV_EN.pdf', tr: 'assets/cv/Ismet_Guler_CV_TR.pdf' },
   about: [
     'I am a 3rd-year Computer Engineering student at Erciyes University. With a partner, I built an ERP system that an auto repair shop now uses every day, and I published a geography game on Google Play.',
-    'I also worked at the university’s Computer Research Center as part of a student program and was on the software team of a TEKNOFEST rocket club.',
+    'I also worked part-time at the university’s Computer Science Research and Application Center (BAUM) through the İŞKUR Youth Program, and I was on the software team of a TEKNOFEST rocket team.',
     'Right now I am learning Java backend development.',
   ],
   facts: [
@@ -23,7 +23,7 @@ export const PROFILE = {
   services: [
     ['Learning Java backend', 'Working through Java, OOP, SQL and then Spring Boot, writing the code myself.'],
     ['Maintaining the ERP', 'Fixing issues, adding small features and keeping the shop’s system running.'],
-    ['Embedded projects', 'Small C projects on STM32 and Raspberry Pi Pico boards.'],
+    ['STM32 exercises', 'Small C programs on an STM32 board, from GPIO and UART up to FreeRTOS.'],
   ],
 };
 
@@ -52,8 +52,8 @@ export const PROJECTS = [
     id: 'rocket-avionics', car: 'rocket', color: '#ff6a1f', plate: '38 RKT 003',
     name: 'Rocket Avionics', model: 'Streamliner', rev: 'Ignite', horn: 'Burst',
     status: 'Embedded · TEKNOFEST rocket team',
-    tag: 'Software team of a university rocket club.',
-    desc: 'I was on the software team of the Arfesa rocket club for TEKNOFEST. I worked on reading sensor data over SPI and I²C on an STM32 board and on testing the communication between the boards.',
+    tag: 'Software team of a TEKNOFEST rocket team.',
+    desc: 'I was on the software team of the Arfesa rocket team for TEKNOFEST. I worked on reading sensor data over SPI and I²C on an STM32 board and on testing the communication between the boards.',
     specs: [['STM32', 'flight board'], ['SPI · I²C · UART', 'protocols'], ['C', 'language']],
     stack: ['C', 'STM32', 'SPI', 'I²C', 'UART'],
     link: ['GitHub', 'https://github.com/IsmetGuler/arfesa-haberlesme-test-case-study'],
@@ -63,7 +63,7 @@ export const PROJECTS = [
     name: 'Notification API', model: 'Signal van', rev: 'Send a ping',
     status: 'Backend · university computer center',
     tag: 'Announcements and push notifications for university apps.',
-    desc: 'A small REST API for announcements and push notifications, made during the student program at Erciyes University’s Computer Research Center (BAUM).',
+    desc: 'A small REST API for announcements and push notifications, made while working part-time at Erciyes University’s Computer Science Research and Application Center (BAUM).',
     specs: [['REST', 'API'], ['BAUM', 'Erciyes University'], ['Push', 'notifications']],
     stack: ['Node.js', 'Express', 'PostgreSQL', 'Firebase Cloud Messaging'],
     link: ['GitHub', 'https://github.com/IsmetGuler/Bilgi_Islem_Bildirim_API'],
@@ -82,15 +82,16 @@ export const PROJECTS = [
 
 export const EXPERIENCE = [
   ['Computer Engineering, 3rd year', 'Erciyes University', '2023 – present · GPA 3.19 / 4.00', 'Courses in programming, data structures, algorithms and software engineering.'],
-  ['Freelance Developer (two-person team)', 'Oto Servis ERP, auto repair shop, Ankara', 'Aug 2026 – present', 'Built a web-based ERP for the shop with a partner. In daily use since September 2026. I gathered the requirements with the staff and I take care of deployment and maintenance.'],
-  ['Student Program', 'Erciyes University Computer Research Center (BAUM) · İŞKUR', 'Nov 2025 – Jun 2026', 'Made a REST API for announcements and push notifications, and helped the technical team with inventory and user support.'],
-  ['Software Team Member', 'Arfesa Rocket Club, TEKNOFEST', 'Sep 2025 – Jun 2026', 'Worked on reading sensor data over SPI and I²C on an STM32 board.'],
+  ['Freelance Software Developer', 'Oto Servis ERP, client project for an auto repair shop (two-person team), Ankara', 'Aug 2026 – present', 'Built a web-based ERP for the shop with a partner. In daily use since September 2026. I gathered the requirements with the staff and I take care of deployment and maintenance.'],
+  ['Part-time Software & IT Support Assistant (İŞKUR Youth Program)', 'Erciyes University, Computer Science Research and Application Center (BAUM)', 'Nov 2025 – Jun 2026', 'Developed a REST API for university announcements and push notifications, and supported the technical team with inventory and user requests.'],
+  ['Software Team Member', 'Arfesa Rocket Team, TEKNOFEST Rocket Competition', 'Sep 2025 – Jun 2026', 'Worked on reading sensor data over SPI and I²C on an STM32 board.'],
 ];
 
 export const SKILLS = [
-  ['Languages', ['C', 'Java', 'C#']],
-  ['Used in my projects', ['Next.js', 'PostgreSQL', 'Prisma', 'Node.js', 'Firebase', 'Kotlin', 'Flutter']],
-  ['Embedded', ['STM32', 'SPI', 'I²C', 'UART']],
-  ['Tools', ['Git', 'GitHub', 'IntelliJ IDEA', 'Android Studio', 'VS Code']],
-  ['Learning now', ['Java OOP', 'SQL', 'Spring Boot']],
+  ['Programming languages', ['C', 'Java', 'C#']],
+  ['Web & databases', ['Next.js', 'Node.js', 'Express', 'REST APIs', 'PostgreSQL', 'Prisma']],
+  ['Mobile', ['Android', 'Firebase']],
+  ['Embedded systems', ['STM32 (HAL)', 'FreeRTOS', 'GPIO', 'UART', 'SPI', 'I²C']],
+  ['Tools', ['Git', 'GitHub', 'STM32CubeIDE', 'Android Studio']],
+  ['Spoken languages', ['Turkish (native)', 'English (B2)']],
 ];
