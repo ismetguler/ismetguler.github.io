@@ -10,7 +10,7 @@ export const PROFILE = {
   github: 'https://github.com/IsmetGuler',
   cv: { en: 'assets/cv/Ismet_Guler_CV_EN.pdf', tr: 'assets/cv/Ismet_Guler_CV_TR.pdf' },
   about: [
-    'I am a 3rd-year Computer Engineering student at Erciyes University. With a partner, I built an ERP system that an auto repair shop now uses every day, and I published a geography game on Google Play.',
+    'I am a 3rd-year Computer Engineering student at Erciyes University. I built an ERP system that an auto repair shop now uses every day, and I published a geography game on Google Play.',
     'I also worked part-time at the university’s Computer Science Research and Application Center (BAUM) through the İŞKUR Youth Program, and I was on the software team of a TEKNOFEST rocket team.',
     'Right now I am learning Java backend development.',
   ],
@@ -33,7 +33,7 @@ export const PROJECTS = [
     name: 'Oto Servis ERP', lang: 'tr', model: 'Service pickup',
     status: 'In use every day at an auto repair shop',
     tag: 'The system an auto repair shop in Ankara runs on.',
-    desc: 'A web-based ERP for an auto repair shop, built in a two-person team. It covers vehicle intake, work orders, stock, customer accounts, invoicing and reports. We moved the shop’s old customer and vehicle records from an MS Access database into PostgreSQL. I talked with the shop staff to understand what they needed, and I handle deployment and maintenance.',
+    desc: 'A web-based ERP I built for an auto repair shop. It covers vehicle intake, work orders, stock, customer accounts, invoicing and reports. I moved the shop’s old customer and vehicle records from an MS Access database into PostgreSQL. I ran the project end to end, from database design to deployment, and I handle maintenance.',
     specs: [['41', 'database tables'], ['30+', 'reports'], ['844', 'vehicles migrated']],
     stack: ['Next.js', 'TypeScript', 'PostgreSQL', 'Prisma'],
     link: ['GitHub', 'https://github.com/ismetguler/oto-servis-erp'],
@@ -82,7 +82,7 @@ export const PROJECTS = [
 
 export const EXPERIENCE = [
   ['Computer Engineering, 3rd year', 'Erciyes University', '2023 – present · GPA 3.19 / 4.00', 'Courses in programming, data structures, algorithms and software engineering.'],
-  ['Freelance Software Developer', 'Oto Servis ERP, client project for an auto repair shop (two-person team), Ankara', 'Aug 2026 – present', 'Built a web-based ERP for the shop with a partner. In daily use since September 2026. I gathered the requirements with the staff and I take care of deployment and maintenance.'],
+  ['Freelance Software Developer', 'Oto Servis ERP, client project for an auto repair shop, Ankara', 'Aug 2026 – present', 'Built a web-based ERP for the shop. In daily use since September 2026. I ran the project end to end, from database design to deployment, and I take care of maintenance.'],
   ['Part-time Software & IT Support Assistant (İŞKUR Youth Program)', 'Erciyes University, Computer Science Research and Application Center (BAUM)', 'Nov 2025 – Jun 2026', 'Developed a REST API for university announcements and push notifications, and supported the technical team with inventory and user requests.'],
   ['Software Team Member', 'Arfesa Rocket Team, TEKNOFEST Rocket Competition', 'Sep 2025 – Jun 2026', 'Worked on reading sensor data over SPI and I²C on an STM32 board.'],
 ];
