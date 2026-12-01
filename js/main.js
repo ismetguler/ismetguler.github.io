@@ -188,7 +188,7 @@ function shareCard() {
   const x = world.bays[1].x;
   world.state.free = [x - 1.9, 1.22, 10.9, x - 2.55, 0.95, 0];
   body.classList.remove('booting'); body.classList.add('og'); loader.classList.add('done');
-  body.insertAdjacentHTML('beforeend', '<div class="og-card"><span class="mark"><b>IG</b></span><h2>İsmet Güler</h2><p>Full-stack &amp; mobile developer</p><em>Apps people <i>actually use.</i></em><small>ismetguler.github.io</small></div>');
+  body.insertAdjacentHTML('beforeend', '<div class="og-card"><span class="mark"><b>IG</b></span><h2>İsmet Güler</h2><p>Computer Engineering student</p><em>Things I <i>built.</i></em><small>ismetguler.github.io</small></div>');
   window.__booted = true;
 }
 

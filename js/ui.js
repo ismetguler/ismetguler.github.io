@@ -80,17 +80,17 @@ const PANELS = {
       <h2>${esc(PROFILE.name)}</h2>
       <dl class="id-card">
         <dt>Role</dt><dd>${esc(PROFILE.role)}</dd>
-        <dt>Base</dt><dd>${esc(PROFILE.location)} · remote, worldwide</dd>
+        <dt>Base</dt><dd>${esc(PROFILE.location)}</dd>
         <dt>School</dt><dd>Erciyes University · Computer Engineering</dd>
         <dt>English</dt><dd>B2</dd>
-        <dt>Status</dt><dd>Available for remote work</dd>
+        <dt>Year</dt><dd>3rd year</dd>
       </dl>
       ${PROFILE.about.map((t) => `<p>${esc(t)}</p>`).join('')}
       <h3>By the numbers</h3>
       <dl class="sheet">${PROFILE.facts.map(([v, l]) => `<div><dt>${esc(v)}</dt><dd>${esc(l)}</dd></div>`).join('')}</dl>
-      <h3>What I do</h3>
+      <h3>What I’m doing now</h3>
       <ul class="rows">${PROFILE.services.map(([t, d]) => `<li><strong>${esc(t)}</strong><p>${esc(d)}</p></li>`).join('')}</ul>
-      <div class="car-actions"><button class="btn primary" data-panel="contact"><span>Hire me</span></button><a class="btn" href="${esc(PROFILE.cv.en)}" download><span>Download CV ↓</span></a></div>
+      <div class="car-actions"><button class="btn primary" data-panel="contact"><span>Contact</span></button><a class="btn" href="${esc(PROFILE.cv.en)}" download><span>Download CV ↓</span></a></div>
       <p class="tip"><a href="${esc(PROFILE.cv.tr)}" download>CV in Turkish ↓</a></p>`;
   },
   logbook() {
@@ -103,14 +103,14 @@ const PANELS = {
   toolbox() {
     return `
       <p class="eyebrow">Toolbox</p>
-      <h2>How I get it done</h2>
+      <h2>Skills</h2>
       ${SKILLS.map(([t, list]) => `<h3>${esc(t)}</h3>${chips(list)}`).join('')}`;
   },
   contact() {
     return `
-      <p class="eyebrow">Hire me</p>
-      <h2>Got a project in mind?</h2>
-      <p>Tell me what you want to build. I’ll come back with a clear scope, timeline, and price — usually within a day. Remote, worldwide.</p>
+      <p class="eyebrow">Contact</p>
+      <h2>Let’s talk</h2>
+      <p>If you want to ask about one of my projects or just say hi, send me an email.</p>
       <h3>Reach me</h3>
       <div class="links">
         <a href="mailto:${esc(PROFILE.email)}"><b>Email</b><span>${esc(PROFILE.email)}</span></a>
@@ -188,7 +188,7 @@ export function buildClassic(root, on) {
     </header>
     <section>
       <p class="eyebrow">${esc(PROFILE.role)} · ${esc(PROFILE.location)}</p>
-      <h1>${esc(PROFILE.name)}<br><em>builds apps people actually use.</em></h1>
+      <h1>${esc(PROFILE.name)}<br><em>Computer Engineering student.</em></h1>
       <p class="lead">${esc(PROFILE.about[0])}</p>
       <dl class="sheet facts">${PROFILE.facts.map(([v, l]) => `<div><dt>${esc(v)}</dt><dd>${esc(l)}</dd></div>`).join('')}</dl>
     </section>
@@ -212,7 +212,7 @@ export function buildClassic(root, on) {
     </section>
     <section>
       <h2>Contact</h2>
-      <p class="lead">Tell me what you want to build. I’ll come back with a clear scope, timeline, and price — usually within a day.</p>
+      <p class="lead">If you want to ask about one of my projects or just say hi, send me an email.</p>
       <div class="links" style="margin-top:24px">
         <a href="mailto:${esc(PROFILE.email)}"><b>Email</b><span>${esc(PROFILE.email)}</span></a>
         <a href="${esc(PROFILE.linkedin)}" target="_blank" rel="noopener"><b>LinkedIn</b><span>in/ismet-güler ↗</span></a>
@@ -221,7 +221,7 @@ export function buildClassic(root, on) {
         <a href="${esc(PROFILE.cv.tr)}" download><b lang="tr">Özgeçmiş</b><span>PDF · Türkçe ↓</span></a>
       </div>
     </section>
-    <footer>© ${esc(PROFILE.name)} · built remotely from Türkiye</footer>`;
+    <footer>© ${esc(PROFILE.name)} · Kayseri, Türkiye</footer>`;
   fillGitHub(root);
   root.addEventListener('click', (e) => { if (e.target.closest('[data-act=garage]')) on.garage(); });
 }
