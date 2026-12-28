@@ -704,7 +704,7 @@ const SPECS = {
         cyl(0.12, 0.12, 0.36, S.steel, -2.4, 1.12, 0, 'x', 18);                       // drag-chute canister
         c.sideDecal(1.5, 0.3, -0.5, 0.42, (g, w, h) => {
           txt(g, 'ARFESA', w * 0.02, h * 0.5, h * 0.9, '#16171a', 800, 'left', true);
-          txt(g, 'AVIONICS · STM32 · KALMAN', w * 0.98, h * 0.5, h * 0.3, '#db2318', 700, 'right');
+          txt(g, 'STM32 · SPI · I²C', w * 0.98, h * 0.5, h * 0.3, '#db2318', 700, 'right');
         });
         c.sideDecal(0.5, 0.24, 1.3, 0.42, (g, w, h) => { txt(g, '06', w / 2, h / 2, h * 1.0, '#16171a', 800, 'center', true); });
         return (t, p) => {
@@ -717,7 +717,7 @@ const SPECS = {
     };
   },
 
-  // 07 — the signal van for the notification API
+  // 07 — the warehouse van for the stock tracking system
   van() {
     const x0 = -2.5, x1 = 2.52;
     return {
@@ -757,15 +757,12 @@ const SPECS = {
         c.mirrors(1.72, 1.36, 0.95, S.plastic); c.handles([0.86, -0.36], 1.0); c.doorLines([0.58, 1.66, -0.9], 0.4, 1.12);
         both((s) => box(0.02, 0.86, 0.012, S.plastic, 0.5, 1.58, s * (c.half(0.5) * 0.975 * 0.985 + 0.0), 0.004));
         c.sideDecal(1.9, 0.62, -1.0, 1.62, (g, w, h) => {
-          const b = h * 0.3, cx = h * 0.42, cy = h * 0.46;                             // bell
-          g.fillStyle = '#10b8a6'; g.beginPath(); g.moveTo(cx - b, cy + b * 0.8); g.quadraticCurveTo(cx - b * 0.75, cy + b * 0.3, cx - b * 0.72, cy - b * 0.2);
-          g.quadraticCurveTo(cx - b * 0.7, cy - b * 1.05, cx, cy - b * 1.08); g.quadraticCurveTo(cx + b * 0.7, cy - b * 1.05, cx + b * 0.72, cy - b * 0.2);
-          g.quadraticCurveTo(cx + b * 0.75, cy + b * 0.3, cx + b, cy + b * 0.8); g.closePath(); g.fill();
-          g.beginPath(); g.arc(cx, cy + b * 1.05, b * 0.24, 0, 7); g.fill();
-          g.fillStyle = '#e0352b'; g.beginPath(); g.arc(cx + b * 0.75, cy - b * 0.8, b * 0.36, 0, 7); g.fill();
-          txt(g, '1', cx + b * 0.75, cy - b * 0.78, b * 0.5, '#fff', 800);
-          txt(g, 'NOTIFICATION API', h * 0.92, h * 0.36, h * 0.3, '#15171a', 800, 'left', true);
-          txt(g, 'BAUM  ·  BACKEND → MOBILE  ·  DELIVERED', h * 0.94, h * 0.72, h * 0.13, '#0c8f81', 700, 'left');
+          const b = h * 0.3, cx = h * 0.42, cy = h * 0.5;                              // cardboard box
+          g.fillStyle = '#10b8a6'; g.fillRect(cx - b, cy - b * 0.55, b * 2, b * 1.5);
+          g.fillStyle = '#0c8f81'; g.fillRect(cx - b * 1.1, cy - b * 0.95, b * 2.2, b * 0.4);
+          g.fillStyle = '#e9ebee'; g.fillRect(cx - b * 0.16, cy - b * 0.95, b * 0.32, b * 0.85);
+          txt(g, 'STOCK TRACKING', h * 0.92, h * 0.36, h * 0.3, '#15171a', 800, 'left', true);
+          txt(g, 'FABRIC WAREHOUSE  ·  WEB + MOBILE', h * 0.94, h * 0.72, h * 0.13, '#0c8f81', 700, 'left');
         }, true);
         c.plates(0.63, 0.8);
         return (t, p) => {

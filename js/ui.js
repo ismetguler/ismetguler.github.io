@@ -14,7 +14,7 @@ function titleHTML(name) {
 }
 
 const chips = (list) => `<ul class="chips">${list.map((s) => `<li>${esc(s)}</li>`).join('')}</ul>`;
-const linkBtn = (p, cls = '') => `<a class="btn ${cls}" href="${esc(p.link[1])}" target="_blank" rel="noopener"><span>${esc(p.link[0])} ↗</span></a>`;
+const linkBtn = (p, cls = '') => !p.link ? '' : `<a class="btn ${cls}" href="${esc(p.link[1])}" target="_blank" rel="noopener"><span>${esc(p.link[0])} ↗</span></a>`;
 
 // Live GitHub numbers. Public API, no key; cached for the session and dropped silently if it fails.
 let gh = null;
@@ -82,7 +82,7 @@ const PANELS = {
         <dt>Role</dt><dd>${esc(PROFILE.role)}</dd>
         <dt>Base</dt><dd>${esc(PROFILE.location)}</dd>
         <dt>School</dt><dd>Erciyes University · Computer Engineering</dd>
-        <dt>English</dt><dd>B2</dd>
+        <dt>English</dt><dd>Intermediate</dd>
         <dt>Year</dt><dd>3rd year</dd>
       </dl>
       ${PROFILE.about.map((t) => `<p>${esc(t)}</p>`).join('')}
@@ -114,7 +114,7 @@ const PANELS = {
       <h3>Reach me</h3>
       <div class="links">
         <a href="mailto:${esc(PROFILE.email)}"><b>Email</b><span>${esc(PROFILE.email)}</span></a>
-        <a href="${esc(PROFILE.linkedin)}" target="_blank" rel="noopener"><b>LinkedIn</b><span>in/ismet-güler ↗</span></a>
+        <a href="${esc(PROFILE.linkedin)}" target="_blank" rel="noopener"><b>LinkedIn</b><span>in/ismetguler ↗</span></a>
         <a href="${esc(PROFILE.github)}" target="_blank" rel="noopener"><b>GitHub</b><span>IsmetGuler ↗</span></a>
         <a href="${esc(PROFILE.cv.en)}" download><b>CV</b><span>PDF · English ↓</span></a>
         <a href="${esc(PROFILE.cv.tr)}" download><b lang="tr">Özgeçmiş</b><span>PDF · Türkçe ↓</span></a>
@@ -194,7 +194,7 @@ export function buildClassic(root, on) {
     </section>
     <section>
       <h2>Selected work</h2>
-      ${PROJECTS.map((p) => `<article><h3${lang(p)}>${esc(p.name)}</h3><p class="car-status" style="--car:${p.color}">${esc(p.status)}</p><p>${esc(p.desc)}</p>${chips(p.stack)}<a class="more" href="${esc(p.link[1])}" target="_blank" rel="noopener">${esc(p.link[0])} ↗</a></article>`).join('')}
+      ${PROJECTS.map((p) => `<article><h3${lang(p)}>${esc(p.name)}</h3><p class="car-status" style="--car:${p.color}">${esc(p.status)}</p><p>${esc(p.desc)}</p>${chips(p.stack)}${p.link ? `<a class="more" href="${esc(p.link[1])}" target="_blank" rel="noopener">${esc(p.link[0])} ↗</a>` : ''}</article>`).join('')}
     </section>
     <section>
       <h2>About</h2>
@@ -215,7 +215,7 @@ export function buildClassic(root, on) {
       <p class="lead">If you want to ask about one of my projects or just say hi, send me an email.</p>
       <div class="links" style="margin-top:24px">
         <a href="mailto:${esc(PROFILE.email)}"><b>Email</b><span>${esc(PROFILE.email)}</span></a>
-        <a href="${esc(PROFILE.linkedin)}" target="_blank" rel="noopener"><b>LinkedIn</b><span>in/ismet-güler ↗</span></a>
+        <a href="${esc(PROFILE.linkedin)}" target="_blank" rel="noopener"><b>LinkedIn</b><span>in/ismetguler ↗</span></a>
         <a href="${esc(PROFILE.github)}" target="_blank" rel="noopener"><b>GitHub</b><span>IsmetGuler ↗</span></a>
         <a href="${esc(PROFILE.cv.en)}" download><b>CV</b><span>PDF · English ↓</span></a>
         <a href="${esc(PROFILE.cv.tr)}" download><b lang="tr">Özgeçmiş</b><span>PDF · Türkçe ↓</span></a>
