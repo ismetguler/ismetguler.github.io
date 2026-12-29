@@ -84,9 +84,8 @@ export const EXPERIENCE = [
 ];
 
 export const SKILLS = [
-  ['Languages', ['TypeScript', 'SQL', 'Kotlin', 'Java', 'C']],
+  ['Languages', ['Java', 'C', 'SQL']],
   ['Concepts', ['OOP', 'REST APIs', 'CI/CD']],
-  ['Backend', ['Node.js', 'Next.js', 'Prisma']],
   ['Databases', ['PostgreSQL', 'Cloud Firestore']],
   ['Tools', ['Git', 'GitHub', 'Google Cloud Run', 'Android Studio']],
   ['Spoken languages', ['Turkish (native)', 'English (intermediate)']],
